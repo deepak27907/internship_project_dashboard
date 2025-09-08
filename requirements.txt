@@ -1,0 +1,13 @@
+streamlit>=1.20
+python-dotenv
+requests
+Pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+beautifulsoup4
+twilio
+paramiko
+openai
+bs4
